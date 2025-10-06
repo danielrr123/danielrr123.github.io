@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nachos Don Juan - Auténticos Nachos Mexicanos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo" id="home-link">
+                    <i class="fas fa-pepper-hot"></i> NACHOS DON JUAN
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="home">Inicio</a></li>
+                        <li><a href="#" class="nav-link" data-section="menu">Menú</a></li>
+                        <li><a href="#" class="nav-link" data-section="nosotros">Nosotros</a></li>
+                        <li><a href="#" class="nav-link" data-section="contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="container">
+                <h1>¡SABOR AUTÉNTICO MEXICANO!</h1>
+                <p>Descubre los nachos más deliciosos preparados con ingredientes frescos y recetas tradicionales de México. ¡Una explosión de sabor en cada bocado!</p>
+                <a href="#" class="btn" id="explore-btn">Ordenar Ahora <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Nuestra Especialidad</h2>
+            
+            <!-- Accesos rápidos -->
+            <div class="quick-access">
+                <div class="quick-access-item" data-section="menu">
+                    <i class="fas fa-utensils"></i>
+                    <span>Ver Menú</span>
+                </div>
+                <div class="quick-access-item" id="quick-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Mi Pedido</span>
+                </div>
+                <div class="quick-access-item" data-section="contacto">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Ubicación</span>
+                </div>
+                <div class="quick-access-item" id="quick-offers">
+                    <i class="fas fa-tag"></i>
+                    <span>Ofertas</span>
+                </div>
+            </div>
+
+            <!-- Banner promocional -->
+            <div class="promo-banner">
+                <h3>¡OFERTA DE LANZAMIENTO!</h3>
+                <p>Lleva 2 órdenes de Nachos Tradicionales y obtén 50% de descuento en la segunda. Válido hasta agotar existencias.</p>
+            </div>
+
+            <div class="products-grid" id="featured-products">
+                <!-- Los productos se cargarán dinámicamente aquí -->
+            </div>
+
+            <!-- Estadísticas -->
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">25min</div>
+                    <div class="stat-label">Tiempo de Entrega</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Ingredientes Frescos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">Calificación</div>
+                </div>
+            </div>
+
+            <div class="special-offer">
+                <i class="fas fa-gift"></i> ¡OFERTA ESPECIAL! Llévate 20% de descuento en tu primer pedido usando el código: NACHOS20
+            </div>
+
+            <div class="delivery-time">
+                <i class="fas fa-shipping-fast"></i> ENTREGA EXPRESS: Recibe tus nachos en 25 minutos o menos
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section">
+        <div class="category-header">
+            <div class="container">
+                <h1>Nuestro Menú</h1>
+                <p>Descubre nuestra variedad de nachos preparados con los ingredientes más frescos y auténticos sabores mexicanos</p>
+            </div>
+        </div>
+        <div class="container">
+            <!-- Pestañas de categorías -->
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="all">Todos</div>
+                <div class="category-tab" data-category="tradicionales">Tradicionales</div>
+                <div class="category-tab" data-category="especiales">Especiales</div>
+            </div>
+
+            <div class="products-grid" id="menu-products">
+                <!-- Los productos se cargarán dinámicamente aquí -->
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section">
+        <div class="category-header">
+            <div class="container">
+                <h1>Sobre Nachos Don Juan</h1>
+                <p>Conoce la pasión y tradición detrás de cada plato que servimos</p>
+            </div>
+        </div>
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto; padding: 50px 0;">
+                <div style="background: var(--color-card-bg); padding: 40px; border-radius: 20px; box-shadow: var(--shadow);">
+                    <h2 style="color: var(--color-accent); margin-bottom: 30px; text-align: center; font-size: 2.2rem;">Nuestra Historia</h2>
+                    <p style="margin-bottom: 25px; font-size: 1.2rem; line-height: 1.8; color: var(--color-light-text);">
+                        Nachos Don Juan nacio por el querer emprender de 10 jovenes estudiantes un pequeño emprendimiento casero.
+                    </p>
+                    <p style="margin-bottom: 25px; font-size: 1.2rem; line-height: 1.8; color: var(--color-light-text);">
+                     todo es un pequeño emprendimiento de jivenes estudiantes.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px;">
+                        <div style="text-align: center; padding: 25px; background: rgba(255,199,44,0.1); border-radius: 15px; border-left: 5px solid var(--color-accent);">
+                            <i class="fas fa-seedling" style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 20px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 15px;">Ingredientes Frescos</h3>
+                            <p style="color: var(--color-muted-text);">Trabajamos con productores locales para garantizar la máxima frescura en cada ingrediente</p>
+                        </div>
+                        <div style="text-align: center; padding: 25px; background: rgba(200,16,46,0.1); border-radius: 15px; border-left: 5px solid var(--color-primary);">
+                            <i class="fas fa-clock" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 20px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 15px;">Preparación Artesanal</h3>
+                            <p style="color: var(--color-muted-text);">Cada orden se prepara al momento con el cuidado y dedicación que mereces</p>
+                        </div>
+                        <div style="text-align: center; padding: 25px; background: rgba(0,168,107,0.1); border-radius: 15px; border-left: 5px solid var(--color-secondary);">
+                            <i class="fas fa-truck" style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 20px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 15px;">Entrega Rápida</h3>
+                            <p style="color: var(--color-muted-text);">Nuestro sistema de entrega garantiza que tus nachos lleguen calientes y perfectos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="category-header">
+            <div class="container">
+                <h1>Contáctanos</h1>
+                <p>¿Tienes preguntas o comentarios? Nos encantaría escucharte</p>
+            </div>
+        </div>
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; padding: 50px 0;">
+                <div style="background: var(--color-card-bg); padding: 40px; border-radius: 20px; box-shadow: var(--shadow);">
+                    <h2 style="color: var(--color-accent); margin-bottom: 30px; text-align: center;">Información de Contacto</h2>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 40px;">
+                        <div style="text-align: center; padding: 25px; background: rgba(255,199,44,0.1); border-radius: 15px;">
+                            <i class="fas fa-map-marker-alt" style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 15px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 10px;">Dirección</h3>
+                            <p style="color: var(--color-muted-text);">Av. del Nacho, 123<br>San Salvador, El Salvador</p>
+                        </div>
+                        <div style="text-align: center; padding: 25px; background: rgba(200,16,46,0.1); border-radius: 15px;">
+                            <i class="fas fa-phone" style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 15px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 10px;">Teléfono</h3>
+                            <p style="color: var(--color-muted-text);">+503 2255 7788<br>Lun-Dom: 10am - 10pm</p>
+                        </div>
+                        <div style="text-align: center; padding: 25px; background: rgba(0,168,107,0.1); border-radius: 15px;">
+                            <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 15px;"></i>
+                            <h3 style="color: var(--color-accent); margin-bottom: 10px;">Email</h3>
+                            <p style="color: var(--color-muted-text);">ordenes@nachosdonjuan.com<br>info@nachosdonjuan.com</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="color: var(--color-accent); margin-bottom: 20px; text-align: center;">Horarios de Atención</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 30px;">
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255,199,44,0.1); border-radius: 8px;">
+                            <span style="color: var(--color-light-text);">Lunes - Viernes</span>
+                            <span style="font-weight: 700; color: var(--color-accent);">10:00 - 22:00</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255,199,44,0.1); border-radius: 8px;">
+                            <span style="color: var(--color-light-text);">Sábados</span>
+                            <span style="font-weight: 700; color: var(--color-accent);">11:00 - 23:00</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 12px; background: rgba(255,199,44,0.1); border-radius: 8px;">
+                            <span style="color: var(--color-light-text);">Domingos</span>
+                            <span style="font-weight: 700; color: var(--color-accent);">11:00 - 21:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NACHOS DON JUAN</h3>
+                    <p style="margin-bottom: 20px; color: var(--color-muted-text);">Creao y fundado por el grupo 5 </p>
+                    <p style="color: var(--color-muted-text);">Creado en 2025 idea de 1° soft B.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="home"><i class="fas fa-home"></i> Inicio</a></li>
+                        <li><a href="#" class="nav-link" data-section="menu"><i class="fas fa-utensils"></i> Menú</a></li>
+                        <li><a href="#" class="nav-link" data-section="nosotros"><i class="fas fa-users"></i> Nosotros</a></li>
+                        <li><a href="#" class="nav-link" data-section="contacto"><i class="fas fa-phone"></i> Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Atención al Cliente</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Preguntas Frecuentes</a></li>
+                        <li><a href="#"><i class="fas fa-shipping-fast"></i> Envíos a Domicilio</a></li>
+                        <li><a href="#"><i class="fas fa-user-shield"></i> Política de Privacidad</a></li>
+                        <li><a href="#"><i class="fas fa-file-contract"></i> Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contáctanos</h3>
+                    <ul>
+                        <li><a href="tel:+50322557788"><i class="fas fa-phone"></i> +503 2255 7788</a></li>
+                        <li><a href="mailto:ordenes@nachosdonjuan.com"><i class="fas fa-envelope"></i> ordenes@nachosdonjuan.com</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Av. del Nacho, 123<br>San Salvador</a></li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Nachos Don Juan - Todos los derechos reservados | Hecho con <i class="fas fa-heart" style="color: var(--color-primary);"></i> en El Salvador</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- CARRITO MEJORADO Y RESPONSIVO -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-cart"></i> Tu Pedido</h2>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-content">
+            <div class="cart-items" id="cart-items"></div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Realizar Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE PAGO MEJORADO -->
+    <div class="payment-modal" id="payment-modal">
+        <div class="payment-header">
+            <h2><i class="fas fa-credit-card"></i> Completa tu Pedido</h2>
+            <button class="close-payment" id="close-payment">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <form id="payment-form">
+            <div class="form-group">
+                <label for="customer-name">Nombre Completo</label>
+                <input type="text" id="customer-name" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="form-group">
+                <label for="customer-phone">Teléfono</label>
+                <input type="tel" id="customer-phone" placeholder="Tu número de teléfono" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Dirección de Entrega</label>
+                <textarea id="address" placeholder="Tu dirección completa para la entrega" rows="3" required></textarea>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="delivery-time">Horario de Entrega</label>
+                    <select id="delivery-time" required>
+                        <option value="">Selecciona un horario</option>
+                        <option value="asap">Lo más pronto posible</option>
+                        <option value="12-14">12:00 - 14:00</option>
+                        <option value="14-16">14:00 - 16:00</option>
+                        <option value="16-18">16:00 - 18:00</option>
+                        <option value="18-20">18:00 - 20:00</option>
+                        <option value="20-22">20:00 - 22:00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="payment-method">Método de Pago</label>
+                    <select id="payment-method" required>
+                        <option value="">Selecciona método</option>
+                        <option value="cash">Efectivo al recibir</option>
+                        <option value="card">Tarjeta de crédito/débito</option>
+                        <option value="transfer">Transferencia bancaria</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="special-notes">Notas Especiales</label>
+                <textarea id="special-notes" placeholder="Instrucciones especiales para la entrega o preparación" rows="3"></textarea>
+            </div>
+            <button type="submit" class="pay-btn">Confirmar Pedido</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
